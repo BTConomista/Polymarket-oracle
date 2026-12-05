@@ -1,0 +1,16 @@
+{
+ "giorno": "2026-12-05",
+ "nota": "verbale di OGNI fetch, riusciti e falliti. Un giorno senza questo file è un giorno di cui non sappiamo nulla, e va trattato come tale in ogni analisi.",
+ "tentati": 1,
+ "falliti": 0,
+ "voci": [
+  {
+   "url": "https://api.open-meteo.com/v1/forecast?latitude=50.611962&longitude=3.130631&hourly=temperature_2m%2Cprecipitation%2Cwind_speed_10m%2Crelative_humidity_2m&timezone=UTC&forecast_days=16",
+   "quando_utc": "2026-12-05T15:46:38.444600+00:00",
+   "esito": "ok",
+   "http": 200,
+   "byte": 14082,
+   "durata_s": 0.12
+  }
+ ]
+}
